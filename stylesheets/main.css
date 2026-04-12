@@ -1,0 +1,140 @@
+@media screen {
+   header{
+        position: sticky;
+        top: -2%;
+    }
+    nav{
+        text-align: center;
+        background-color: rgb(233, 174, 98);
+        padding: 1vh 1vw;
+        border-radius: 1rem;
+    }
+    a{
+        display: block;
+        background-color: rgb(240, 205, 159);
+        color: black;
+        padding: 2%;
+        margin: 2% 10%;
+        border-radius: 0.5rem;
+    }
+    img.logo{
+        display: block;
+        margin: auto;
+        width: 20vw;
+        background-color: rgb(240, 205, 159);
+        border-style: solid;
+        border-color:black;
+        border-width: 2px;
+        border-radius: 3rem;
+    }
+    /*Aside from the background color all of this is for testing the header*/
+    body{
+        text-align: center;
+        background-color:lightblue;
+    }
+    main{
+        display: inline-block;
+        background-color: rgb(167, 93, 33);
+        border-radius: 0.5rem;
+    }
+    h1{
+        display: inline-block;
+        padding: 5px 10vw;
+        background-color: orange;
+        border-style: solid;
+        border-color: orange;
+        border-radius: 2rem;
+        margin: 10px 25%;
+    }
+    h2{
+        display: inline-block;
+        padding: 5px 10vw;
+        background-color: rgb(255, 58, 58);
+        border-style: solid;
+        border-color: rgb(255, 32, 32);
+        border-radius: 2rem;
+        margin: 10px 25%;
+    }
+    img.portrait{        
+        border-style: solid;
+        border-color:black;
+        border-width: 2px;
+        border-radius: 2rem;
+        border-width: 3px;
+        display: block;
+        width: 16vw;
+        margin:auto;
+    }
+    summary{
+        display: inline-block;
+        max-width: 16rem;
+        background-color: rgb(153, 216, 35);
+        border-style: solid;
+        border-color: rgb(117, 167, 24);
+        border-radius: 2rem;
+        border-width: 10px;
+        padding: 1rem;
+        margin:20px;
+        max-width:70%;
+    }
+    footer{
+        text-align: center;
+        background-color: rgb(233, 174, 98);
+        padding: 1vh 1vw;
+        border-radius: 1rem;
+    }
+}
+@media (min-width:768px) {
+    header{
+        text-align: center;
+    }
+    nav{
+        display: inline-block;
+        padding: 1rem 5vw;
+
+    }
+    a{
+        display: inline-block;
+        padding: 1rem 4.5vw;
+        border-radius: 1rem;
+        margin: 0;
+    }
+    img.logo{
+        float:left;
+        margin: -0.3rem 1rem 0rem 1rem;
+        max-width: 4rem;
+    }
+    main{
+        margin:0% 10%;
+        border-radius: 3rem;
+    }
+    footer{
+        display: inline-block;
+        padding: 0.5rem 23.4vw;
+    }
+}
+@media (min-width:1025px) {
+    nav{
+        padding: 1vh clamp(1rem, 10vw, 625px);
+    }
+    a{
+        padding: 1.5em clamp(1rem, 5vw, 100px);
+        margin: 1rem 1vw;
+    }
+    img.logo{
+        margin: -0.3rem 4rem 0rem -2vw;
+        max-width: 6rem;
+    }
+    main{
+        margin:0% 5%;
+        border-radius: 4rem;
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+    img.portrait{
+        max-width: 10rem;
+    }
+    footer{
+        padding: 1rem clamp(1rem, 35.2vw, 600px);
+    }
+}
