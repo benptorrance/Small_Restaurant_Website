@@ -77,7 +77,7 @@
         border-radius: 1rem;
         margin: 0;
     }
-    img{
+    img.logo{
         float:left;
         margin: -0.3rem 1rem 0rem 1rem;
         max-width: 4rem;
@@ -99,7 +99,7 @@
         padding: 1.5em clamp(1rem, 5vw, 100px);
         margin: 1rem 1vw;
     }
-    img{
+    img.logo{
         margin: -0.3rem 4rem 0rem -2vw;
         max-width: 6rem;
     }
